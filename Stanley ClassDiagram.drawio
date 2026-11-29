@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="l7ekNYmQV92wg075UCXc">
+    <mxGraphModel dx="2146" dy="1342" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CcC6776YiwTsDF44LNZ1-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="250" width="250" x="270" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-34" edge="1" parent="1" source="CcC6776YiwTsDF44LNZ1-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="CcC6776YiwTsDF44LNZ1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CcC6776YiwTsDF44LNZ1-2" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="330" width="330" x="12.5" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="CcC6776YiwTsDF44LNZ1-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#000000,#FFFFFF);fillColor=#000000;" value="" vertex="1">
+          <mxGeometry height="10" width="330" x="12.5" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="CcC6776YiwTsDF44LNZ1-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#000000,#FFFFFF);fillColor=#000000;" value="" vertex="1">
+          <mxGeometry height="10" width="250" x="270" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-33" edge="1" parent="1" source="CcC6776YiwTsDF44LNZ1-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="CcC6776YiwTsDF44LNZ1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-35" edge="1" parent="1" source="CcC6776YiwTsDF44LNZ1-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="CcC6776YiwTsDF44LNZ1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CcC6776YiwTsDF44LNZ1-7" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="330" width="330" x="481" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="CcC6776YiwTsDF44LNZ1-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#000000,#FFFFFF);fillColor=#000000;" value="" vertex="1">
+          <mxGeometry height="10" width="330" x="481" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="CcC6776YiwTsDF44LNZ1-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=28;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;ui:LGaPUi&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="125" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="CcC6776YiwTsDF44LNZ1-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=28;" value="LGaPUi" vertex="1">
+          <mxGeometry height="30" width="100" x="122.5" y="297" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=28;" value="LGaPApp" vertex="1">
+          <mxGeometry height="30" width="125" x="332.5" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=28;" value="+main:void" vertex="1">
+          <mxGeometry height="30" width="125" x="332.5" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="+getProgress():String" vertex="1">
+          <mxGeometry height="25" width="220" x="12.5" y="393.5" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="+getGoals():String" vertex="1">
+          <mxGeometry height="25" width="170" x="12.5" y="371" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;p&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;+addButt():JButton&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="12.5" y="421" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;p&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;+delButt():JButton&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="12.5" y="431" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;p&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;+updateButt():JButton&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="12.5" y="441" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;p&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;+compButt():JButton&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="12.5" y="451" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;p&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;+goalsTf():TextField&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="12.5" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;p&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;+goalsJl():JLabel&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="12.5" y="481" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;p&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;+outputTf():TextField&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="12.5" y="491" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;p&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;ArrayList&amp;lt;ourgoal&amp;gt;&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="17" width="140" x="23" y="582" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=28;" value="Learning" vertex="1">
+          <mxGeometry height="30" width="100" x="599" y="297" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;+setProgress(progress:String)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="260" x="519" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;+setGoals(goals:String)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="260" x="519" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;+getGoals():String&lt;/font&gt;" vertex="1">
+          <mxGeometry height="25" width="170" x="520" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;+getProgress():String&lt;/font&gt;" vertex="1">
+          <mxGeometry height="25" width="220" x="520" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;+Details():String&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="570" x="520" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;+Details():String&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="21" width="134.5" x="12.5" y="599" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;p&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;+exitButt():JButton&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="12.5" y="516" as="geometry" />
+        </mxCell>
+        <mxCell id="jX68rrrAttHzFENEaSkt-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=20;labelBackgroundColor=none;" value="&lt;p&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;+backButt():JButton&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="10" width="100" x="12.5" y="526" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
