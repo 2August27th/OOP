@@ -6,7 +6,7 @@ package lgapapp;
 
 /**
  *
- * @author ssjbj
+ * @author StanleyU
  */
 public class Goal {
     protected String goals;
