@@ -10,6 +10,8 @@ package lgapapp;
  */
 public class Learning {
     protected String goals, progress;
+    
+    Learning newGoals = new Learning(goals, "0%");
 
     public Learning(String goals, String progress) {
         this.goals = goals;
