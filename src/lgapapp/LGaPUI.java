@@ -37,7 +37,6 @@ public class LGaPUI extends javax.swing.JFrame {
         jComboBox1 = new javax.swing.JComboBox<>();
         addButt = new javax.swing.JButton();
         delButt = new javax.swing.JButton();
-        progressJl = new javax.swing.JLabel();
         outputTf = new javax.swing.JTextField();
         goalsJl = new javax.swing.JLabel();
         goalsTf = new javax.swing.JTextField();
@@ -58,9 +57,6 @@ public class LGaPUI extends javax.swing.JFrame {
 
         delButt.setText("Delete Goal");
         delButt.addActionListener(this::delButtActionPerformed);
-
-        progressJl.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
-        progressJl.setText("Goal Progress:");
 
         outputTf.addActionListener(this::outputTfActionPerformed);
 
@@ -101,10 +97,8 @@ public class LGaPUI extends javax.swing.JFrame {
                     .addGroup(layout.createSequentialGroup()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addGroup(layout.createSequentialGroup()
-                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(progressJl, javax.swing.GroupLayout.PREFERRED_SIZE, 119, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(compButt, javax.swing.GroupLayout.PREFERRED_SIZE, 117, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addComponent(compButt, javax.swing.GroupLayout.PREFERRED_SIZE, 117, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addGap(18, 18, 18)
                                 .addComponent(updateButt, javax.swing.GroupLayout.PREFERRED_SIZE, 117, javax.swing.GroupLayout.PREFERRED_SIZE))
                             .addGroup(layout.createSequentialGroup()
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -132,7 +126,7 @@ public class LGaPUI extends javax.swing.JFrame {
                     .addGroup(layout.createSequentialGroup()
                         .addContainerGap()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(homeButt, javax.swing.GroupLayout.DEFAULT_SIZE, 35, Short.MAX_VALUE)
+                            .addComponent(homeButt, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                             .addComponent(backButt, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                             .addComponent(exitButt, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                         .addGap(35, 35, 35))
@@ -148,13 +142,11 @@ public class LGaPUI extends javax.swing.JFrame {
                 .addComponent(goalsJl)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(outputTf, javax.swing.GroupLayout.PREFERRED_SIZE, 194, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(24, 24, 24)
-                .addComponent(progressJl, javax.swing.GroupLayout.PREFERRED_SIZE, 22, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(compButt, javax.swing.GroupLayout.PREFERRED_SIZE, 42, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(updateButt, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(18, 18, 18))
+                .addContainerGap())
         );
 
         pack();
@@ -178,7 +170,7 @@ public class LGaPUI extends javax.swing.JFrame {
         //Whoevers UI is before mine, we have yet to decide as of writing this
         //SphereUI ui = new SphereUI();
         //ui.setVisible(true);
-        //dispose();
+        dispose();
     }//GEN-LAST:event_backButtActionPerformed
 
     private void addButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_addButtActionPerformed
@@ -238,6 +230,7 @@ public class LGaPUI extends javax.swing.JFrame {
 
     private void homeButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_homeButtActionPerformed
         // TODO add your handling code here:
+        dispose();
     }//GEN-LAST:event_homeButtActionPerformed
 
     /**
@@ -277,7 +270,6 @@ public class LGaPUI extends javax.swing.JFrame {
     private javax.swing.JButton homeButt;
     private javax.swing.JComboBox<String> jComboBox1;
     private javax.swing.JTextField outputTf;
-    private javax.swing.JLabel progressJl;
     private javax.swing.JButton updateButt;
     // End of variables declaration//GEN-END:variables
 }
