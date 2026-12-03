@@ -57,6 +57,7 @@
                               <EmptySpace type="separate" max="-2" attributes="0"/>
                               <Component id="updateButt" min="-2" pref="117" max="-2" attributes="0"/>
                           </Group>
+                          <Component id="goalsJl" alignment="0" min="-2" max="-2" attributes="0"/>
                           <Group type="102" alignment="0" attributes="0">
                               <Group type="103" groupAlignment="0" attributes="0">
                                   <Group type="103" groupAlignment="0" max="-2" attributes="0">
@@ -69,14 +70,13 @@
                                   </Group>
                                   <Component id="goalsJl1" alignment="0" min="-2" max="-2" attributes="0"/>
                               </Group>
-                              <EmptySpace min="-2" pref="32" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
                               <Component id="homeButt" min="-2" pref="46" max="-2" attributes="0"/>
                               <EmptySpace max="-2" attributes="0"/>
                               <Component id="backButt" min="-2" pref="48" max="-2" attributes="0"/>
                               <EmptySpace max="-2" attributes="0"/>
-                              <Component id="exitButt" min="-2" pref="36" max="-2" attributes="0"/>
+                              <Component id="exitButt" min="-2" pref="48" max="-2" attributes="0"/>
                           </Group>
-                          <Component id="goalsJl" alignment="0" min="-2" max="-2" attributes="0"/>
                       </Group>
                       <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
                   </Group>
@@ -92,8 +92,10 @@
                   <Group type="102" attributes="0">
                       <EmptySpace max="-2" attributes="0"/>
                       <Group type="103" groupAlignment="0" attributes="0">
-                          <Component id="homeButt" max="32767" attributes="0"/>
-                          <Component id="backButt" alignment="0" max="32767" attributes="0"/>
+                          <Group type="103" alignment="0" groupAlignment="3" attributes="0">
+                              <Component id="backButt" alignment="3" max="32767" attributes="0"/>
+                              <Component id="homeButt" alignment="3" max="32767" attributes="0"/>
+                          </Group>
                           <Component id="exitButt" alignment="0" max="32767" attributes="0"/>
                       </Group>
                       <EmptySpace min="-2" pref="35" max="-2" attributes="0"/>
