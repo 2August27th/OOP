@@ -8,30 +8,30 @@ package lgapapp;
  *
  * @author StanleyU
  */
-public class Learning extends Goal implements Progress {
+public class Learning extends Goal implements Progress{
 
     protected String progress;
 
-    public Learning(String goals, String progress) {
+    public Learning(String goals, String progress){
         super(goals);
         this.progress = progress;
     }
 
-    public Learning() {
+    public Learning(){
     }
 
     @Override
-    public String getProgress() {
+    public String getProgress(){
         return progress;
     }
 
     @Override
-    public void setProgress(String progress) {
+    public void setProgress(String progress){
         this.progress = progress;
     }
 
     @Override
-    public String getDetails() {
+    public String getDetails(){
         return "My Goal: "+goals+", Goal progress: "+progress;
     }
 }

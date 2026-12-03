@@ -8,7 +8,7 @@ package lgapapp;
  *
  * @author StanleyU
  */
-public interface Progress {
+public interface Progress{
     public String getProgress();
 
     public void setProgress(String progress);

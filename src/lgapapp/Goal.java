@@ -8,25 +8,25 @@ package lgapapp;
  *
  * @author StanleyU
  */
-public class Goal {
+public class Goal{
     protected String goals;
 
-    public Goal(String goals) {
+    public Goal(String goals){
         this.goals = goals;
     }
 
-    public Goal() {
+    public Goal(){
     }
 
-    public String getGoals() {
+    public String getGoals(){
         return goals;
     }
 
-    public void setGoals(String goals) {
+    public void setGoals(String goals){
         this.goals = goals;
     }
 
-    public String getDetails() {
+    public String getDetails(){
         return goals;
     }
 
