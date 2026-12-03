@@ -175,8 +175,8 @@ public class LGaPUI extends javax.swing.JFrame {
     private void backButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_backButtActionPerformed
         // TODO add your handling code here:
         //Whoevers UI is before mine, we have yet to decide as of writing this
-        SphereUI ui = new SphereUI();
-        ui.setVisible(true);
+        //SphereUI ui = new SphereUI();
+        //ui.setVisible(true);
         dispose();
     }//GEN-LAST:event_backButtActionPerformed
 
@@ -237,7 +237,7 @@ public class LGaPUI extends javax.swing.JFrame {
 
     private void homeButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_homeButtActionPerformed
         // TODO add your handling code here:
-        new HomePageGUI().setVisible(true);
+        //new HomePageGUI().setVisible(true);
         
         this.setVisible(false);
         System.out.println("closed");
