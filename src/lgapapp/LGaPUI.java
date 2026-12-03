@@ -219,7 +219,7 @@ public class LGaPUI extends javax.swing.JFrame {
                 l.setProgress("75%");
             }
             else if (l.getProgress().equals("75%")){
-                l.setProgress("100%");
+                l.setProgress("100% Goal Completed!");
             }
             outputTf.setText("");
             
