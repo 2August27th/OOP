@@ -6,7 +6,7 @@ package lgapapp;
 
 
 //Whoevers UI is before mine, we have yet to decide as of writing this
-//import SphereUI.SphereUI;
+//import HomepageUI.HomepageUI;
 /**
  *
  * @author StanleyU
