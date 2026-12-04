@@ -275,7 +275,7 @@ public class LGaPUI extends javax.swing.JFrame {
         if (search == null || search.trim().isEmpty()){
             return;
         }
-        String results = "";
+        String results = " ";
         for (int i = 0; i < ourgoal.size(); i++){
             Goal g = ourgoal.get(i);
             if (g.getGoals().toLowerCase().contains(search.trim().toLowerCase())){
