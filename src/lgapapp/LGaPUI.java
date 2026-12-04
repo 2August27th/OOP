@@ -223,13 +223,13 @@ public class LGaPUI extends javax.swing.JFrame {
             // Interface reference to a Goal created.
             Progress l = ourgoal.get(ourgoal.size() - 1);
             if (l.getProgress().equals("0%")){
-                l.setProgress("25");
+                l.setProgress("25%");
             } else if (l.getProgress().equals("25%")){
                 l.setProgress("50%");
             } else if (l.getProgress().equals("50%")){
                 l.setProgress("75%");
             } else if (l.getProgress().equals("75%")){
-                l.setProgress("100%\n Goal Completed!");
+                l.setProgress("100%");
             }
             displayGoals();
         }
