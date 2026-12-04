@@ -23,7 +23,7 @@ public class LGaPUI extends javax.swing.JFrame {
      */
     public LGaPUI() {
         initComponents();
-        setTitle("Sphere - Learning Goals and Progress");
+        setTitle("Student Sphere - Learning Goals and Progress");
         setLocationRelativeTo(null);
         goalTa.setEditable(false);
         progBar.setStringPainted(true);
@@ -39,8 +39,8 @@ public class LGaPUI extends javax.swing.JFrame {
     }
     
     //declare arrayList
-    private ArrayList<Learning> ourgoal = new ArrayList<>();
-    private GoalSaves goalFile = new GoalSaves();
+    private ArrayList<Learning> ourgoal = new ArrayList<>(); //Stores our learning goals
+    private GoalSaves goalFile = new GoalSaves(); //saving and load goals
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
@@ -202,24 +202,25 @@ public class LGaPUI extends javax.swing.JFrame {
 
     private void addButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_addButtActionPerformed
         String goal = goalsTf.getText().trim();
-        if (goal.isEmpty()){
-            JOptionPane.showMessageDialog(this, "Enter a goal first.");
+        if (goal.isEmpty()){ //Check if a goal was entered
+            JOptionPane.showMessageDialog(this, "Enter a goal first."); //if not displays enter your first goal 
             return;
         }
-        ourgoal.add(new Learning(goal, "0%"));
+        ourgoal.add(new Learning(goal, "0%")); //every goal starts with the progress of 0%
         goalsTf.setText("");
         displayGoals();
     }//GEN-LAST:event_addButtActionPerformed
 
     private void delButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_delButtActionPerformed
         if (ourgoal.size() > 0){
-            ourgoal.remove(ourgoal.size() - 1);
-            displayGoals();
+            ourgoal.remove(ourgoal.size() - 1); //Removes the newest goal that wa added
+            displayGoals(); //runs our displaygoals function to display the new changes
         }
     }//GEN-LAST:event_delButtActionPerformed
 
     private void updateButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_updateButtActionPerformed
         if (ourgoal.size() > 0){
+            
             // Interface reference to a Goal created.
             Progress l = ourgoal.get(ourgoal.size() - 1);
             if (l.getProgress().equals("0%")){
@@ -255,9 +256,9 @@ public class LGaPUI extends javax.swing.JFrame {
     }//GEN-LAST:event_loadButtActionPerformed
 
     public void displayGoals(){
-        goalTa.setText("");
+        goalTa.setText(""); //clears the goalsTa before displaying another goal
         for (int i = 0; i < ourgoal.size(); i++){
-            //Goal reference to call Learning's getDetails() method.
+            //Goal reference to call Learning getDetails() method.
             Goal g = ourgoal.get(i);
             goalTa.append(g.getDetails() + "\n");
         }
@@ -271,6 +272,7 @@ public class LGaPUI extends javax.swing.JFrame {
     }
 
     private void searchGoals(){
+        //Search for matching goals
         String search = JOptionPane.showInputDialog(this, "Search goals:");
         if (search == null || search.trim().isEmpty()){
             return;
@@ -278,7 +280,7 @@ public class LGaPUI extends javax.swing.JFrame {
         String results = " ";
         for (int i = 0; i < ourgoal.size(); i++){
             Goal g = ourgoal.get(i);
-            if (g.getGoals().toLowerCase().contains(search.trim().toLowerCase())){
+            if (g.getGoals().toLowerCase().contains(search.trim().toLowerCase())){ //Ignores letters casing when searching using toLowerCase()
                 results += g.getDetails() + "\n";
             }
         }
@@ -289,6 +291,7 @@ public class LGaPUI extends javax.swing.JFrame {
     }
 
     private void saveGoals(){
+        //Saves all goals to the text file (goals.txt)
         try {
             goalFile.save(ourgoal);
             JOptionPane.showMessageDialog(this, "Goals saved");
@@ -298,6 +301,7 @@ public class LGaPUI extends javax.swing.JFrame {
     }
 
     private void loadGoals(){
+        //load saved goals from goals.txt
         try {
             ourgoal = goalFile.load();
             displayGoals();
