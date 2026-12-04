@@ -23,7 +23,7 @@ public class LGaPUI extends javax.swing.JFrame {
      */
     public LGaPUI() {
         initComponents();
-        setTitle("Student Sphere - Learning Goals and Progress");
+        setTitle("Learning Goals and Progress");
         setLocationRelativeTo(null);
         goalTa.setEditable(false);
         progBar.setStringPainted(true);
@@ -237,9 +237,9 @@ public class LGaPUI extends javax.swing.JFrame {
     }//GEN-LAST:event_updateButtActionPerformed
 
     private void homeButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_homeButtActionPerformed
-        // Connect to the main gui
+        // Connect to the homepage gui
         // saveGoals();
-        // new SphereUI().setVisible(true);
+        // new HomepageUI().setVisible(true);
         // dispose();
     }//GEN-LAST:event_homeButtActionPerformed
 
