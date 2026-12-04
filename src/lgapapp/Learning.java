@@ -32,6 +32,6 @@ public class Learning extends Goal implements Progress{
 
     @Override
     public String getDetails(){
-        return "My Goal: "+goals+", Goal progress: "+progress;
+        return "My Goal: "+goals;
     }
 }
