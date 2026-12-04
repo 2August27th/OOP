@@ -220,7 +220,7 @@ public class LGaPUI extends javax.swing.JFrame {
 
     private void updateButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_updateButtActionPerformed
         if (ourgoal.size() > 0){
-            // Interface reference to a Learning object.
+            // Interface reference to a Goal created.
             Progress l = ourgoal.get(ourgoal.size() - 1);
             if (l.getProgress().equals("0%")){
                 l.setProgress("25");
@@ -229,7 +229,7 @@ public class LGaPUI extends javax.swing.JFrame {
             } else if (l.getProgress().equals("50%")){
                 l.setProgress("75%");
             } else if (l.getProgress().equals("75%")){
-                l.setProgress("100%");
+                l.setProgress("100%\n Goal Completed!");
             }
             displayGoals();
         }
@@ -257,7 +257,7 @@ public class LGaPUI extends javax.swing.JFrame {
     public void displayGoals(){
         goalTa.setText("");
         for (int i = 0; i < ourgoal.size(); i++){
-            //Goal reference calls Learning's getDetails().
+            //Goal reference to call Learning's getDetails() method.
             Goal g = ourgoal.get(i);
             goalTa.append(g.getDetails() + "\n");
         }
@@ -267,7 +267,7 @@ public class LGaPUI extends javax.swing.JFrame {
             String progress = ourgoal.get(ourgoal.size() - 1).getProgress();
             progBar.setValue(Integer.parseInt(progress.replace("%", "")));
         }
-        progBar.setString("Latest goal: " + progBar.getValue() + "%");
+        progBar.setString("Your goal: " + progBar.getValue() + "%");
     }
 
     private void searchGoals(){
@@ -291,7 +291,7 @@ public class LGaPUI extends javax.swing.JFrame {
     private void saveGoals(){
         try {
             goalFile.save(ourgoal);
-            JOptionPane.showMessageDialog(this, "Goals saved to goals.txt");
+            JOptionPane.showMessageDialog(this, "Goals saved");
         } catch (IOException e){
             JOptionPane.showMessageDialog(this, "Could not save goals: " + e.getMessage());
         }
@@ -301,7 +301,7 @@ public class LGaPUI extends javax.swing.JFrame {
         try {
             ourgoal = goalFile.load();
             displayGoals();
-            JOptionPane.showMessageDialog(this, "Goals are here!");
+            JOptionPane.showMessageDialog(this, "Goals are loaded!");
         } catch (IOException e){
             JOptionPane.showMessageDialog(this, "Could not load goals: " + e.getMessage());
         }
