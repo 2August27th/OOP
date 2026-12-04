@@ -25,15 +25,15 @@ public class LGaPUI extends javax.swing.JFrame {
         initComponents();
         setTitle("Sphere - Learning Goals and Progress");
         setLocationRelativeTo(null);
-        jTextArea1.setEditable(false);
+        goalTa.setEditable(false);
         progBar.setStringPainted(true);
         goalsTf.setText("");
         try {
             ourgoal = goalFile.load();
-        } catch (java.io.FileNotFoundException e) {
-            System.out.println("No saved goals found.");
-        } catch (IOException e) {
-            JOptionPane.showMessageDialog(this, "Could not load goals: " + e.getMessage());
+        } catch (java.io.FileNotFoundException e){
+            System.out.println("No goal saved.");
+        } catch (IOException e){
+            JOptionPane.showMessageDialog(this, "Can't load goal: " + e.getMessage());
         }
         displayGoals();
     }
@@ -59,8 +59,8 @@ public class LGaPUI extends javax.swing.JFrame {
         homeButt = new javax.swing.JButton();
         lgapJl = new javax.swing.JLabel();
         progBar = new javax.swing.JProgressBar();
-        jScrollPane1 = new javax.swing.JScrollPane();
-        jTextArea1 = new javax.swing.JTextArea();
+        goalDisplay = new javax.swing.JScrollPane();
+        goalTa = new javax.swing.JTextArea();
         searchButt = new javax.swing.JButton();
         saveButt = new javax.swing.JButton();
         loadButt = new javax.swing.JButton();
@@ -94,9 +94,9 @@ public class LGaPUI extends javax.swing.JFrame {
 
         progBar.setForeground(new java.awt.Color(0, 204, 51));
 
-        jTextArea1.setColumns(20);
-        jTextArea1.setRows(5);
-        jScrollPane1.setViewportView(jTextArea1);
+        goalTa.setColumns(20);
+        goalTa.setRows(5);
+        goalDisplay.setViewportView(goalTa);
 
         searchButt.setText("Search");
         searchButt.addActionListener(this::searchButtActionPerformed);
@@ -113,49 +113,47 @@ public class LGaPUI extends javax.swing.JFrame {
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(goalDisplay, javax.swing.GroupLayout.Alignment.TRAILING)
                     .addGroup(layout.createSequentialGroup()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                                .addGap(57, 57, 57)
-                                .addComponent(goalsJl)
-                                .addGap(214, 214, 214))
-                            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                .addGroup(layout.createSequentialGroup()
+                            .addGroup(layout.createSequentialGroup()
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                     .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                         .addGroup(layout.createSequentialGroup()
                                             .addGap(155, 155, 155)
-                                            .addComponent(updateButt, javax.swing.GroupLayout.PREFERRED_SIZE, 117, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                        .addGroup(layout.createSequentialGroup()
-                                            .addGap(107, 107, 107)
-                                            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                                                .addGroup(layout.createSequentialGroup()
-                                                    .addComponent(addButt, javax.swing.GroupLayout.PREFERRED_SIZE, 93, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                                    .addGap(18, 18, 18)
-                                                    .addComponent(delButt))
-                                                .addComponent(goalsTf, javax.swing.GroupLayout.PREFERRED_SIZE, 204, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                                        .addGroup(layout.createSequentialGroup()
-                                            .addGap(117, 117, 117)
-                                            .addComponent(progBar, javax.swing.GroupLayout.PREFERRED_SIZE, 205, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                                    .addGap(77, 77, 77))
-                                .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                                    .addContainerGap()
-                                    .addComponent(lgapJl)
-                                    .addGap(106, 106, 106)
-                                    .addComponent(homeButt, javax.swing.GroupLayout.PREFERRED_SIZE, 48, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)))
+                                            .addComponent(updateButt, javax.swing.GroupLayout.PREFERRED_SIZE, 117, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                            .addGap(127, 127, 127))
+                                        .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                                            .addContainerGap()
+                                            .addComponent(lgapJl)
+                                            .addGap(106, 106, 106)
+                                            .addComponent(homeButt, javax.swing.GroupLayout.PREFERRED_SIZE, 48, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                            .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)))
+                                    .addGroup(layout.createSequentialGroup()
+                                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                            .addGroup(layout.createSequentialGroup()
+                                                .addGap(74, 74, 74)
+                                                .addComponent(searchButt, javax.swing.GroupLayout.PREFERRED_SIZE, 89, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                                .addGap(8, 8, 8)
+                                                .addComponent(saveButt)
+                                                .addGap(8, 8, 8)
+                                                .addComponent(loadButt))
+                                            .addGroup(layout.createSequentialGroup()
+                                                .addGap(117, 117, 117)
+                                                .addComponent(progBar, javax.swing.GroupLayout.PREFERRED_SIZE, 205, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                                        .addGap(43, 43, 43)))
+                                .addComponent(exitButt, javax.swing.GroupLayout.PREFERRED_SIZE, 48, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addComponent(goalsJl)
                             .addGroup(layout.createSequentialGroup()
-                                .addGap(74, 74, 74)
-                                .addComponent(searchButt, javax.swing.GroupLayout.PREFERRED_SIZE, 89, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addGap(8, 8, 8)
-                                .addComponent(saveButt)
-                                .addGap(8, 8, 8)
-                                .addComponent(loadButt)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)))
-                        .addComponent(exitButt, javax.swing.GroupLayout.PREFERRED_SIZE, 48, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(46, 46, 46)
-                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 302, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                                .addContainerGap()
+                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                                    .addGroup(layout.createSequentialGroup()
+                                        .addComponent(addButt, javax.swing.GroupLayout.PREFERRED_SIZE, 93, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                        .addComponent(delButt))
+                                    .addComponent(goalsTf, javax.swing.GroupLayout.PREFERRED_SIZE, 270, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                        .addGap(0, 6, Short.MAX_VALUE)))
+                .addContainerGap())
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -166,19 +164,19 @@ public class LGaPUI extends javax.swing.JFrame {
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                             .addComponent(exitButt, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                             .addComponent(homeButt))
-                        .addGap(36, 36, 36))
+                        .addGap(156, 156, 156))
                     .addGroup(layout.createSequentialGroup()
                         .addComponent(lgapJl)
-                        .addGap(40, 40, 40)))
-                .addComponent(goalsTf, javax.swing.GroupLayout.PREFERRED_SIZE, 32, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(delButt, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addComponent(addButt, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addGap(42, 42, 42)
+                        .addComponent(goalsTf, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                            .addComponent(addButt, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                            .addComponent(delButt, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                        .addGap(48, 48, 48)))
                 .addComponent(goalsJl)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(goalDisplay, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(11, 11, 11)
                 .addComponent(updateButt, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(18, 18, 18)
@@ -204,7 +202,7 @@ public class LGaPUI extends javax.swing.JFrame {
 
     private void addButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_addButtActionPerformed
         String goal = goalsTf.getText().trim();
-        if (goal.isEmpty()) {
+        if (goal.isEmpty()){
             JOptionPane.showMessageDialog(this, "Enter a goal first.");
             return;
         }
@@ -214,23 +212,23 @@ public class LGaPUI extends javax.swing.JFrame {
     }//GEN-LAST:event_addButtActionPerformed
 
     private void delButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_delButtActionPerformed
-        if (ourgoal.size() > 0) {
+        if (ourgoal.size() > 0){
             ourgoal.remove(ourgoal.size() - 1);
             displayGoals();
         }
     }//GEN-LAST:event_delButtActionPerformed
 
     private void updateButtActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_updateButtActionPerformed
-        if (ourgoal.size() > 0) {
+        if (ourgoal.size() > 0){
             // Interface reference to a Learning object.
             Progress l = ourgoal.get(ourgoal.size() - 1);
-            if (l.getProgress().equals("0%")) {
-                l.setProgress("25%");
-            } else if (l.getProgress().equals("25%")) {
+            if (l.getProgress().equals("0%")){
+                l.setProgress("25");
+            } else if (l.getProgress().equals("25%")){
                 l.setProgress("50%");
-            } else if (l.getProgress().equals("50%")) {
+            } else if (l.getProgress().equals("50%")){
                 l.setProgress("75%");
-            } else if (l.getProgress().equals("75%")) {
+            } else if (l.getProgress().equals("75%")){
                 l.setProgress("100%");
             }
             displayGoals();
@@ -256,14 +254,14 @@ public class LGaPUI extends javax.swing.JFrame {
         loadGoals();
     }//GEN-LAST:event_loadButtActionPerformed
 
-    public void displayGoals() {
-        jTextArea1.setText("");
-        for (int i = 0; i < ourgoal.size(); i++) {
-            // Polymorphism: Goal reference calls Learning's getDetails().
+    public void displayGoals(){
+        goalTa.setText("");
+        for (int i = 0; i < ourgoal.size(); i++){
+            //Goal reference calls Learning's getDetails().
             Goal g = ourgoal.get(i);
-            jTextArea1.append(g.getDetails() + "\n");
+            goalTa.append(g.getDetails() + "\n");
         }
-        if (ourgoal.isEmpty()) {
+        if (ourgoal.isEmpty()){
             progBar.setValue(0);
         } else {
             String progress = ourgoal.get(ourgoal.size() - 1).getProgress();
@@ -272,41 +270,39 @@ public class LGaPUI extends javax.swing.JFrame {
         progBar.setString("Latest goal: " + progBar.getValue() + "%");
     }
 
-    private void searchGoals() {
-        String search = JOptionPane.showInputDialog(this, "Search for a goal:");
-        if (search == null || search.trim().isEmpty()) {
+    private void searchGoals(){
+        String search = JOptionPane.showInputDialog(this, "Search goals:");
+        if (search == null || search.trim().isEmpty()){
             return;
         }
         String results = "";
-        for (int i = 0; i < ourgoal.size(); i++) {
+        for (int i = 0; i < ourgoal.size(); i++){
             Goal g = ourgoal.get(i);
-            if (g.getGoals().toLowerCase().contains(search.trim().toLowerCase())) {
+            if (g.getGoals().toLowerCase().contains(search.trim().toLowerCase())){
                 results += g.getDetails() + "\n";
             }
         }
-        if (results.isEmpty()) {
+        if (results.isEmpty()){
             results = "No matching goals found.";
         }
         JOptionPane.showMessageDialog(this, results);
     }
 
-    private void saveGoals() {
+    private void saveGoals(){
         try {
             goalFile.save(ourgoal);
             JOptionPane.showMessageDialog(this, "Goals saved to goals.txt");
-        } catch (IOException e) {
+        } catch (IOException e){
             JOptionPane.showMessageDialog(this, "Could not save goals: " + e.getMessage());
         }
     }
 
-    private void loadGoals() {
-        int choice = JOptionPane.showConfirmDialog(this, "Replace current goals with saved goals?", "Load Goals", JOptionPane.YES_NO_OPTION);
-        if (choice != JOptionPane.YES_OPTION) return;
+    private void loadGoals(){
         try {
             ourgoal = goalFile.load();
             displayGoals();
-            JOptionPane.showMessageDialog(this, "Goals loaded!");
-        } catch (IOException e) {
+            JOptionPane.showMessageDialog(this, "Goals are here!");
+        } catch (IOException e){
             JOptionPane.showMessageDialog(this, "Could not load goals: " + e.getMessage());
         }
     }
@@ -332,7 +328,7 @@ public class LGaPUI extends javax.swing.JFrame {
         }
         //</editor-fold>
 
-        /* Create and display the form */
+        //Create and display the form
         java.awt.EventQueue.invokeLater(() -> new LGaPUI().setVisible(true));
     }
 
@@ -340,11 +336,11 @@ public class LGaPUI extends javax.swing.JFrame {
     private javax.swing.JButton addButt;
     private javax.swing.JButton delButt;
     private javax.swing.JButton exitButt;
+    private javax.swing.JScrollPane goalDisplay;
+    private javax.swing.JTextArea goalTa;
     private javax.swing.JLabel goalsJl;
     private javax.swing.JTextField goalsTf;
     private javax.swing.JButton homeButt;
-    private javax.swing.JScrollPane jScrollPane1;
-    private javax.swing.JTextArea jTextArea1;
     private javax.swing.JLabel lgapJl;
     private javax.swing.JButton loadButt;
     private javax.swing.JProgressBar progBar;
